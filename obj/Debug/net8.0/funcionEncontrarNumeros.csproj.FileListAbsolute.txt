@@ -1,0 +1,14 @@
+E:\workSpace\EncontrarNumeros\funcionEncontrarNumeros\bin\Debug\net8.0\funcionEncontrarNumeros.exe
+E:\workSpace\EncontrarNumeros\funcionEncontrarNumeros\bin\Debug\net8.0\funcionEncontrarNumeros.deps.json
+E:\workSpace\EncontrarNumeros\funcionEncontrarNumeros\bin\Debug\net8.0\funcionEncontrarNumeros.runtimeconfig.json
+E:\workSpace\EncontrarNumeros\funcionEncontrarNumeros\bin\Debug\net8.0\funcionEncontrarNumeros.dll
+E:\workSpace\EncontrarNumeros\funcionEncontrarNumeros\bin\Debug\net8.0\funcionEncontrarNumeros.pdb
+E:\workSpace\EncontrarNumeros\funcionEncontrarNumeros\obj\Debug\net8.0\funcionEncontrarNumeros.GeneratedMSBuildEditorConfig.editorconfig
+E:\workSpace\EncontrarNumeros\funcionEncontrarNumeros\obj\Debug\net8.0\funcionEncontrarNumeros.AssemblyInfoInputs.cache
+E:\workSpace\EncontrarNumeros\funcionEncontrarNumeros\obj\Debug\net8.0\funcionEncontrarNumeros.AssemblyInfo.cs
+E:\workSpace\EncontrarNumeros\funcionEncontrarNumeros\obj\Debug\net8.0\funcionEncontrarNumeros.csproj.CoreCompileInputs.cache
+E:\workSpace\EncontrarNumeros\funcionEncontrarNumeros\obj\Debug\net8.0\funcionEncontrarNumeros.dll
+E:\workSpace\EncontrarNumeros\funcionEncontrarNumeros\obj\Debug\net8.0\refint\funcionEncontrarNumeros.dll
+E:\workSpace\EncontrarNumeros\funcionEncontrarNumeros\obj\Debug\net8.0\funcionEncontrarNumeros.pdb
+E:\workSpace\EncontrarNumeros\funcionEncontrarNumeros\obj\Debug\net8.0\funcionEncontrarNumeros.genruntimeconfig.cache
+E:\workSpace\EncontrarNumeros\funcionEncontrarNumeros\obj\Debug\net8.0\ref\funcionEncontrarNumeros.dll
